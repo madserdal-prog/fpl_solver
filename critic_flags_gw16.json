@@ -1,0 +1,80 @@
+{
+  "critic_output": {
+    "flags": [
+      {
+        "player_name": "Silva",
+        "risk_level": "medium",
+        "reason": "Headline suggests an active transfer situation: \"Bournemouth transfers: Portugal defender Antonio Silva joins Cherries - BBC\"",
+        "source": "Google News: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KQlNpZC0xRkJWV2hFZXBnUjVPX2EyQnpXaEZkUDVHdGpKVzEtaGdvc0x2MVlnaVN4dUFRei03cFZ3Y19tUEZveUhWeU16ZXVacHNWd0RXODFIV0dMNkNPc2NMZ1Y0YTA?oc=5",
+        "recommendation": "monitor",
+        "news_evidence": true,
+        "player_id": 566
+      },
+      {
+        "player_name": "Verbruggen",
+        "risk_level": "medium",
+        "reason": "Headline mentions injury-related terms: \"Manchester United eye Brighton's Verbruggen as doubts grow over Lammens - 懂球帝\"",
+        "source": "Google News: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zZG1yaEpyTDNlSTVqbFJXbDk0YTlLVzRTRHB5cHRjYzlRa1VpNTZRY01aallyUFVLSXRfZXRzaXE4cVlFUjVYZ1oyelZYVlU?oc=5",
+        "recommendation": "monitor",
+        "news_evidence": true,
+        "player_id": 109
+      },
+      {
+        "player_name": "Vuskovic",
+        "risk_level": "medium",
+        "reason": "Headline suggests an active transfer situation: \"Vuskovic reveals new details on Spurs exit and when he may leave Brighton - London Evening Standard\"",
+        "source": "Google News: https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGhDUDFQM2k2VHpEQTBaNndhSUxxTmRhbGo5em1ueXBJQVFzbEVwVUZaUnU0VVloVDFMbjhzTkpNZnhFUnBzZENPRWlhRzVncEpMYk00RXZ6ZE9aTHRPXzZ2Ym5ycUhYbUZ0UkljM25TRURndmpUeS1pNW00d3FmYTg1cWFnSHJOZlF4U1RjVkhKUQ?oc=5",
+        "recommendation": "monitor",
+        "news_evidence": true,
+        "player_id": 504
+      },
+      {
+        "player_name": "Rudoni",
+        "risk_level": "medium",
+        "reason": "Headline suggests an active transfer situation: \"Coventry's stance on Rudoni transfer as Prem clubs eye star - talkSPORT\"",
+        "source": "Google News: https://news.google.com/rss/articles/CBMif0FVX3lxTE01cURWUzEySzlzMTBiVWxkUnJqbFJuZ2s2aG4yUU5GMDdpLWV1N1RYQnNHUGhOb2ZPazVwSV90MHdES2JBb2VrSElNVlVTa3E4TnBFU2F3SGRVd18tYkFDem03cTRxbDBLN2x6Y2U1RHpyR29aVHNybUJySFNNSm8?oc=5",
+        "recommendation": "monitor",
+        "news_evidence": true,
+        "player_id": 183
+      },
+      {
+        "player_name": "Calvert-Lewin",
+        "risk_level": "medium",
+        "reason": "Knock - 75% chance of playing | Also: Headline suggests an active transfer situation: \"Leeds Already Lining Up January Move to Sign Their Next Dominic Calvert-Lewin - GiveMeSport\"",
+        "source": "FPL API status/chance_of_playing_next_round fields",
+        "recommendation": "monitor",
+        "news_evidence": true,
+        "player_id": 346
+      },
+      {
+        "player_name": "Haaland",
+        "risk_level": "medium",
+        "reason": "Headline suggests an active transfer situation: \"'Nonsense' - clubs frustrated by potential Man City January transfers - BBC\"",
+        "source": "Google News: https://news.google.com/rss/articles/CBMia0FVX3lxTE50b1BKZUFSaW1KMHJRWGRsd3pLdUpBeHdYeXh3UXNMNk9DM21IUjQ5REpoaXdISWwxSURKZm1pTldlTFAwSXlQejJkSkVwMzBZYjlYMXk0SGszcllHN2RJaHZTT09iOUdDUVow?oc=5",
+        "recommendation": "monitor",
+        "news_evidence": true,
+        "player_id": 411
+      }
+    ],
+    "summary": "Found 6 medium-risk (Silva, Verbruggen, Vuskovic, Rudoni, Calvert-Lewin, Haaland) based on FPL data and Google News headlines."
+  },
+  "risk_penalty": {
+    "566": 0.3,
+    "109": 0.3,
+    "504": 0.3,
+    "183": 0.3,
+    "346": 0.3,
+    "411": 0.3
+  },
+  "blocked_captain_ids": [
+    109,
+    183,
+    346,
+    411,
+    504,
+    566
+  ],
+  "unmatched_names": [],
+  "news_lookup_errors": [],
+  "news_systematically_blocked": false
+}

@@ -1,23 +1,23 @@
 {
   "current_squad": [
     1,
-    115,
     4,
-    112,
     566,
-    261,
+    115,
+    13,
     68,
-    427,
+    183,
+    261,
+    249,
     79,
     411,
-    249,
     109,
-    13,
+    112,
     504,
-    183
+    427
   ],
   "bank": 1.0,
-  "free_transfers": 2,
+  "free_transfers": 5,
   "chips_available": [
     "free_hit",
     "bench_boost",
@@ -27,20 +27,20 @@
   "notes": "current_squad/bank auto-refreshed from FPL. free_transfers computed from your real FPL transfer history (see compute_free_transfers()). chips_available/locked_players carried over from the previous file -- edit them manually if they need correcting.",
   "purchase_prices": {
     "1": 6.2,
-    "115": 5.4,
     "4": 8.0,
-    "112": 5.0,
     "566": 5.1,
-    "261": 5.4,
+    "115": 5.4,
+    "13": 7.5,
     "68": 6.6,
-    "427": 7.9,
+    "183": 4.9,
+    "261": 5.4,
+    "249": 5.6,
     "79": 6.5,
     "411": 15.8,
-    "249": 5.6,
     "109": 4.6,
-    "13": 7.5,
+    "112": 5.0,
     "504": 5.2,
-    "183": 4.9
+    "427": 7.9
   },
-  "last_synced_gw": 10
+  "last_synced_gw": 15
 }

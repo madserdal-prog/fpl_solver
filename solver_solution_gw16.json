@@ -1,0 +1,392 @@
+{
+  "squad": [
+    "Gabriel",
+    "Rice",
+    "Hill",
+    "Evanilson",
+    "Silva",
+    "Verbruggen",
+    "De Cuyper",
+    "Groß",
+    "Rudoni",
+    "Barry",
+    "Tzolakis",
+    "Wirtz",
+    "Haaland",
+    "Barnes",
+    "Van Hecke"
+  ],
+  "squad_ids": [
+    4,
+    13,
+    60,
+    79,
+    566,
+    109,
+    115,
+    124,
+    183,
+    249,
+    572,
+    366,
+    411,
+    453,
+    112
+  ],
+  "starting_xi": [
+    "Gabriel",
+    "Hill",
+    "Silva",
+    "De Cuyper",
+    "Groß",
+    "Rudoni",
+    "Barry",
+    "Tzolakis",
+    "Wirtz",
+    "Haaland",
+    "Barnes"
+  ],
+  "starting_xi_ids": [
+    4,
+    60,
+    566,
+    115,
+    124,
+    183,
+    249,
+    572,
+    366,
+    411,
+    453
+  ],
+  "bench": [
+    "Verbruggen",
+    "Rice",
+    "Evanilson",
+    "Van Hecke"
+  ],
+  "bench_ids": [
+    109,
+    13,
+    79,
+    112
+  ],
+  "captain": "Groß",
+  "captain_id": 124,
+  "vice_captain": "Hill",
+  "transfers_in": [
+    "Tzolakis",
+    "Hill",
+    "Barnes",
+    "Wirtz",
+    "Groß"
+  ],
+  "transfers_out": [
+    "Raya",
+    "Vuskovic",
+    "Tavernier",
+    "Mbeumo",
+    "Iwobi"
+  ],
+  "transfer_point_gains": [
+    8.52,
+    6.46,
+    4.54,
+    8.5,
+    13.12
+  ],
+  "transfers_made": 5,
+  "free_transfers_used": 5,
+  "hit_taken": 0,
+  "hit_cost": 0,
+  "expected_points": 66.2,
+  "horizon_expected_points": 295.87,
+  "horizon_weeks": 5,
+  "future_plan": [
+    {
+      "week_offset": 1,
+      "free_transfers_available": 1,
+      "transfers": [
+        [
+          "Gibbs-White",
+          "Rice"
+        ]
+      ],
+      "hit_cost": 0,
+      "captain": "Haaland",
+      "starting_xi_ids": [
+        4,
+        60,
+        566,
+        124,
+        183,
+        249,
+        572,
+        366,
+        411,
+        453,
+        480
+      ],
+      "squad_ids": [
+        4,
+        60,
+        79,
+        566,
+        109,
+        115,
+        124,
+        183,
+        249,
+        572,
+        366,
+        411,
+        453,
+        480,
+        112
+      ],
+      "captain_id": 411
+    },
+    {
+      "week_offset": 2,
+      "free_transfers_available": 1,
+      "transfers": [
+        [
+          "Calvert-Lewin",
+          "Evanilson"
+        ]
+      ],
+      "hit_cost": 0,
+      "captain": "Haaland",
+      "starting_xi_ids": [
+        4,
+        60,
+        566,
+        183,
+        249,
+        572,
+        346,
+        366,
+        411,
+        453,
+        480
+      ],
+      "squad_ids": [
+        4,
+        60,
+        566,
+        109,
+        115,
+        124,
+        183,
+        249,
+        572,
+        346,
+        366,
+        411,
+        453,
+        480,
+        112
+      ],
+      "captain_id": 411
+    },
+    {
+      "week_offset": 3,
+      "free_transfers_available": 1,
+      "transfers": [],
+      "hit_cost": 0,
+      "captain": "Wirtz",
+      "starting_xi_ids": [
+        4,
+        60,
+        115,
+        124,
+        183,
+        572,
+        346,
+        366,
+        411,
+        453,
+        480
+      ],
+      "squad_ids": [
+        4,
+        60,
+        566,
+        109,
+        115,
+        124,
+        183,
+        249,
+        572,
+        346,
+        366,
+        411,
+        453,
+        480,
+        112
+      ],
+      "captain_id": 366
+    },
+    {
+      "week_offset": 4,
+      "free_transfers_available": 2,
+      "transfers": [],
+      "hit_cost": 0,
+      "captain": "Barnes",
+      "starting_xi_ids": [
+        4,
+        60,
+        115,
+        124,
+        183,
+        572,
+        346,
+        366,
+        411,
+        453,
+        480
+      ],
+      "squad_ids": [
+        4,
+        60,
+        566,
+        109,
+        115,
+        124,
+        183,
+        249,
+        572,
+        346,
+        366,
+        411,
+        453,
+        480,
+        112
+      ],
+      "captain_id": 453
+    }
+  ],
+  "objective_value": 252.678,
+  "bench_points": 15.56,
+  "squad_value": 100.5,
+  "bank_remaining": 0.7,
+  "risk_adjusted_players": [
+    "Evanilson",
+    "Silva",
+    "Verbruggen",
+    "Rudoni",
+    "Haaland",
+    "Van Hecke"
+  ],
+  "blocked_from_captaincy_in_squad": [
+    "Silva",
+    "Evanilson",
+    "Verbruggen",
+    "Van Hecke",
+    "Rudoni",
+    "Haaland"
+  ],
+  "price_momentum_notes": [
+    "Tzolakis looks likely to RISE in price soon (net +0.17% of managers this GW)",
+    "Hill looks likely to RISE in price soon (net +2.94% of managers this GW)",
+    "Wirtz looks likely to RISE in price soon (net +0.72% of managers this GW)",
+    "Groß looks likely to RISE in price soon (net +1.57% of managers this GW)",
+    "Raya looks likely to FALL in price soon (net -0.11% of managers this GW)",
+    "Mbeumo looks likely to FALL in price soon (net -0.90% of managers this GW)",
+    "Iwobi looks likely to FALL in price soon (net -0.07% of managers this GW)"
+  ],
+  "fixture_difficulty_notes": [
+    "Gabriel has an EASY run of fixtures over the next 5 GWs (avg FDR 2.2) -- already priced into the 5-GW projection",
+    "Rice has an EASY run of fixtures over the next 5 GWs (avg FDR 2.2) -- already priced into the 5-GW projection"
+  ],
+  "bench_boost_note": "Boosting THIS week's normal bench: +15.56 pts (total 81.76). Restructuring specifically for Bench Boost instead: 82.88 pts (+1.12 vs. just boosting the normal squad).",
+  "agent_captain_review": null,
+  "runner_up": {
+    "transfers_in": [
+      "Tzolakis",
+      "Hill",
+      "Barnes",
+      "Wirtz",
+      "Groß"
+    ],
+    "transfers_out": [
+      "Raya",
+      "Vuskovic",
+      "Tavernier",
+      "Rice",
+      "Iwobi"
+    ],
+    "hit_cost": 0,
+    "gap": 0.01
+  },
+  "chip_plan": {
+    "summary": "PLAY FREE HIT NOW (+4.2) | Plan (chips expire after GW18): Free Hit GW16 (+4.2), Triple Captain GW17 (+6.0), Bench Boost GW18 (+16.1)",
+    "play_now": "free_hit",
+    "play_now_value": 4.25,
+    "assignment": {
+      "free_hit": 16,
+      "bench_boost": 18,
+      "triple_captain": 17
+    },
+    "values": {
+      "free_hit": {
+        "16": 4.25,
+        "17": 0.48,
+        "18": 1.91
+      },
+      "bench_boost": {
+        "16": 11.92,
+        "17": 15.6,
+        "18": 16.05
+      },
+      "triple_captain": {
+        "16": 6.2,
+        "17": 6.02,
+        "18": 6.06
+      }
+    },
+    "deadline_gw": 18,
+    "play_now_squad": {
+      "transfers_in": [
+        "Tzolakis",
+        "Kelleher",
+        "Hill",
+        "Muharemović",
+        "Mukiele",
+        "Jacquet",
+        "Groß",
+        "Barnes",
+        "Wirtz",
+        "Ødegaard",
+        "N.Jackson"
+      ],
+      "transfers_out": [
+        "Raya",
+        "Verbruggen",
+        "Gabriel",
+        "Silva",
+        "Vuskovic",
+        "Van Hecke",
+        "Rudoni",
+        "Rice",
+        "Mbeumo",
+        "Iwobi",
+        "Evanilson"
+      ],
+      "captain": "Groß",
+      "starting_xi": [
+        "Ødegaard",
+        "N.Jackson",
+        "Hill",
+        "Tavernier",
+        "De Cuyper",
+        "Groß",
+        "Barry",
+        "Tzolakis",
+        "Muharemović",
+        "Wirtz",
+        "Barnes"
+      ]
+    }
+  }
+}
