@@ -1,0 +1,61 @@
+{
+  "critic_output": {
+    "flags": [
+      {
+        "player_name": "Raya",
+        "risk_level": "medium",
+        "reason": "Headline suggests an active transfer situation: \"Arsenal news: David Raya awaits medical clearance to face Man City in Premier League - BBC\"",
+        "source": "Google News: https://news.google.com/rss/articles/CBMiaEFVX3lxTE9paWstdUI0b25UZXVMVmpLVXlvRDc5eWtXcHQ0TUl4bkhuZ1l6MTctS3N3YWFaQmtwbUtJN1JLV3VJeWxQYWVjNTRwTnNhWEYydmE5WGVLcjlTOThUVFlXdk9KM1FrbGtr?oc=5",
+        "recommendation": "monitor",
+        "news_evidence": true,
+        "player_id": 1
+      },
+      {
+        "player_name": "De Cuyper",
+        "risk_level": "medium",
+        "reason": "Headline suggests an active transfer situation: \"Maxim De Cuyper - Stats 26/27 - transfermarkt.us\"",
+        "source": "Google News: https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0FiQmNPa0lwR1NEd2pHYVNEbWRoVno3ZkhaM3h0dUthZEJXS1JXY29QbnVfOW1UbVlLcVVpT1lxWk5CRC1RVjMtVFlHQVpuZ2hHSUdkM2xQTnJ6MDVvTmdaUElqYTdiaDRUMmllNHgxakNHU21tUXkyU2pGbzl1X180MWlFVHo5bUR5aE1sOA?oc=5",
+        "recommendation": "monitor",
+        "news_evidence": true,
+        "player_id": 115
+      },
+      {
+        "player_name": "Rudoni",
+        "risk_level": "medium",
+        "reason": "Headline suggests an active transfer situation: \"Coventry's stance on Rudoni transfer as Prem clubs eye star - talkSPORT\"",
+        "source": "Google News: https://news.google.com/rss/articles/CBMif0FVX3lxTE01cURWUzEySzlzMTBiVWxkUnJqbFJuZ2s2aG4yUU5GMDdpLWV1N1RYQnNHUGhOb2ZPazVwSV90MHdES2JBb2VrSElNVlVTa3E4TnBFU2F3SGRVd18tYkFDem03cTRxbDBLN2x6Y2U1RHpyR29aVHNybUJySFNNSm8?oc=5",
+        "recommendation": "monitor",
+        "news_evidence": true,
+        "player_id": 183
+      },
+      {
+        "player_name": "Haaland",
+        "risk_level": "medium",
+        "reason": "Headline suggests an active transfer situation: \"Erling Haaland transfer decision made as Man City discover charges outcome deadline - Daily Express\"",
+        "source": "Google News: https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDVZX24xWC1oR2xvSk55TEVKbnZMZkowa19pLUVTOXJ4RlNVQ19pRG1JRGV5U25NRk5PYUtpUVhGT1dwTGFDeG5NV0ttejVmcDMzckZvYmdMdTNvT3A3b19pMGduaGJXcnZwbXJWbUY0d3lzdDhyYnAzeDlmS2drS19GOXdFSmdnNDRBMVc5V0dnbzBla2gxVFRKRWdBb2ht0gGmAUFVX3lxTE5ZUzhyMU83VWtNd2hMTGZlS3BnVjE5NWxSbXgwSl90VzZ3OWNtazVEYnFjWjRTaDBhN2dYeFg1UHhaYnVRZVVSNHYwM21lRG9WZnBTYzhLVllXV1pRamhmT2k2TWVyWXA0VTFzZUtYd0NKNmNqRE42U1JIa3dLal8tTWtIRFV3ZTNBYjNJdHExQmo5dlJfZmJSMlo0UVkzSjh5ZWE4cFE?oc=5",
+        "recommendation": "monitor",
+        "news_evidence": true,
+        "player_id": 411
+      }
+    ],
+    "summary": "Found 4 medium-risk (Raya, De Cuyper, Rudoni, Haaland) based on FPL data and Google News headlines."
+  },
+  "risk_penalty": {
+    "1": 0.3,
+    "115": 0.3,
+    "183": 0.3,
+    "411": 0.3
+  },
+  "blocked_captain_ids": [
+    1,
+    115,
+    183,
+    411
+  ],
+  "unmatched_names": [],
+  "news_lookup_errors": [
+    "Gomez: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Gomez%22%20Brighton%20premier%20league&hl=en-GB&gl=GB&ceid=GB:en",
+    "Van Hecke: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Van%20Hecke%22%20Spurs%20premier%20league&hl=en-GB&gl=GB&ceid=GB:en"
+  ],
+  "news_systematically_blocked": false
+}

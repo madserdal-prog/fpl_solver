@@ -1,0 +1,348 @@
+{
+  "squad": [
+    "Raya",
+    "Gabriel",
+    "Silva",
+    "Ajer",
+    "Verbruggen",
+    "De Cuyper",
+    "Gomez",
+    "Rudoni",
+    "Barry",
+    "Iwobi",
+    "Calvert-Lewin",
+    "Haaland",
+    "B.Fernandes",
+    "Barnes",
+    "Van Hecke"
+  ],
+  "squad_ids": [
+    1,
+    4,
+    566,
+    87,
+    109,
+    115,
+    127,
+    183,
+    249,
+    261,
+    346,
+    411,
+    426,
+    453,
+    112
+  ],
+  "starting_xi": [
+    "Gabriel",
+    "Silva",
+    "Ajer",
+    "Verbruggen",
+    "De Cuyper",
+    "Gomez",
+    "Barry",
+    "Calvert-Lewin",
+    "Haaland",
+    "B.Fernandes",
+    "Barnes"
+  ],
+  "starting_xi_ids": [
+    4,
+    566,
+    87,
+    109,
+    115,
+    127,
+    249,
+    346,
+    411,
+    426,
+    453
+  ],
+  "bench": [
+    "Raya",
+    "Rudoni",
+    "Iwobi",
+    "Van Hecke"
+  ],
+  "bench_ids": [
+    1,
+    183,
+    261,
+    112
+  ],
+  "captain": "B.Fernandes",
+  "captain_id": 426,
+  "vice_captain": "Barnes",
+  "transfers_in": [
+    "Ajer",
+    "B.Fernandes",
+    "Barnes",
+    "Gomez",
+    "Calvert-Lewin"
+  ],
+  "transfers_out": [
+    "Vuskovic",
+    "Tavernier",
+    "Mbeumo",
+    "Rice",
+    "Evanilson"
+  ],
+  "transfer_point_gains": [
+    -1.73,
+    11.13,
+    12.75,
+    11.35,
+    9.57
+  ],
+  "transfers_made": 5,
+  "free_transfers_used": 5,
+  "hit_taken": 0,
+  "hit_cost": 0,
+  "expected_points": 66.65,
+  "horizon_expected_points": 308.57,
+  "horizon_weeks": 5,
+  "future_plan": [
+    {
+      "week_offset": 1,
+      "free_transfers_available": 1,
+      "transfers": [
+        [
+          "Muharemović",
+          "Gabriel"
+        ]
+      ],
+      "hit_cost": 0,
+      "captain": "B.Fernandes",
+      "starting_xi_ids": [
+        566,
+        109,
+        115,
+        127,
+        183,
+        249,
+        334,
+        346,
+        411,
+        426,
+        453
+      ],
+      "squad_ids": [
+        1,
+        566,
+        87,
+        109,
+        115,
+        127,
+        183,
+        249,
+        261,
+        334,
+        346,
+        411,
+        426,
+        453,
+        112
+      ],
+      "captain_id": 426
+    },
+    {
+      "week_offset": 2,
+      "free_transfers_available": 1,
+      "transfers": [
+        [
+          "Gibbs-White",
+          "Iwobi"
+        ]
+      ],
+      "hit_cost": 0,
+      "captain": "Haaland",
+      "starting_xi_ids": [
+        566,
+        109,
+        115,
+        127,
+        183,
+        334,
+        346,
+        411,
+        426,
+        453,
+        480
+      ],
+      "squad_ids": [
+        1,
+        566,
+        87,
+        109,
+        115,
+        127,
+        183,
+        249,
+        334,
+        346,
+        411,
+        426,
+        453,
+        480,
+        112
+      ],
+      "captain_id": 411
+    },
+    {
+      "week_offset": 3,
+      "free_transfers_available": 1,
+      "transfers": [],
+      "hit_cost": 0,
+      "captain": "B.Fernandes",
+      "starting_xi_ids": [
+        566,
+        109,
+        115,
+        127,
+        183,
+        334,
+        346,
+        411,
+        426,
+        453,
+        480
+      ],
+      "squad_ids": [
+        1,
+        566,
+        87,
+        109,
+        115,
+        127,
+        183,
+        249,
+        334,
+        346,
+        411,
+        426,
+        453,
+        480,
+        112
+      ],
+      "captain_id": 426
+    },
+    {
+      "week_offset": 4,
+      "free_transfers_available": 2,
+      "transfers": [
+        [
+          "Wirtz",
+          "Gibbs-White"
+        ]
+      ],
+      "hit_cost": 0,
+      "captain": "Haaland",
+      "starting_xi_ids": [
+        566,
+        109,
+        115,
+        127,
+        183,
+        334,
+        346,
+        366,
+        411,
+        426,
+        453
+      ],
+      "squad_ids": [
+        1,
+        566,
+        87,
+        109,
+        115,
+        127,
+        183,
+        249,
+        334,
+        346,
+        366,
+        411,
+        426,
+        453,
+        112
+      ],
+      "captain_id": 411
+    }
+  ],
+  "objective_value": 264.325,
+  "bench_points": 15.0,
+  "squad_value": 101.3,
+  "bank_remaining": 0.1,
+  "risk_adjusted_players": [
+    "Raya",
+    "De Cuyper",
+    "Rudoni",
+    "Haaland",
+    "Van Hecke"
+  ],
+  "blocked_from_captaincy_in_squad": [
+    "Raya",
+    "Van Hecke",
+    "De Cuyper",
+    "Rudoni",
+    "Haaland"
+  ],
+  "price_momentum_notes": [
+    "Ajer looks likely to RISE in price soon (net +0.45% of managers this GW)",
+    "B.Fernandes looks likely to RISE in price soon (net +0.34% of managers this GW)",
+    "Barnes looks likely to RISE in price soon (net +1.73% of managers this GW)",
+    "Calvert-Lewin looks likely to RISE in price soon (net +2.75% of managers this GW)",
+    "Tavernier looks likely to FALL in price soon (net -2.51% of managers this GW)",
+    "Mbeumo looks likely to FALL in price soon (net -0.32% of managers this GW)",
+    "Rice looks likely to FALL in price soon (net -0.12% of managers this GW)",
+    "Evanilson looks likely to FALL in price soon (net -3.16% of managers this GW)"
+  ],
+  "fixture_difficulty_notes": [],
+  "bench_boost_note": "Boosting THIS week's normal bench: +15.0 pts (total 81.65). Restructuring specifically for Bench Boost instead: 81.65 pts (+0.0 vs. just boosting the normal squad).",
+  "agent_captain_review": null,
+  "runner_up": {
+    "transfers_in": [
+      "Ajayi",
+      "B.Fernandes",
+      "Barnes",
+      "Gomez",
+      "Calvert-Lewin"
+    ],
+    "transfers_out": [
+      "Vuskovic",
+      "Tavernier",
+      "Mbeumo",
+      "Rice",
+      "Evanilson"
+    ],
+    "hit_cost": 0,
+    "gap": 0.51
+  },
+  "chip_plan": {
+    "summary": "PLAY TRIPLE CAPTAIN NOW (+6.9) | Plan (chips expire after GW18): Triple Captain GW17 (+6.9), Bench Boost GW18 (+13.6) | Not enough weeks left for: Free Hit",
+    "play_now": "triple_captain",
+    "play_now_value": 6.93,
+    "assignment": {
+      "bench_boost": 18,
+      "triple_captain": 17
+    },
+    "values": {
+      "free_hit": {
+        "17": 3.29,
+        "18": 1.02
+      },
+      "bench_boost": {
+        "17": 11.43,
+        "18": 13.63
+      },
+      "triple_captain": {
+        "17": 6.93,
+        "18": 7.29
+      }
+    },
+    "deadline_gw": 18,
+    "play_now_squad": null
+  }
+}
